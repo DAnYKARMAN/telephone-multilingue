@@ -1,0 +1,20 @@
+# Téléphone multilingue (Sogedicom)
+
+> Service d'interprétation téléphonique en temps réel par intelligence artificielle. Chaque interlocuteur parle sa propre langue et entend l'autre dans la sienne. Fonctionne sur une simple ligne téléphonique, y compris depuis un téléphone fixe, sans application, sans connexion internet et sans rien installer.
+
+## L'essentiel
+
+- Origine : développé à la demande d'une municipalité pour son centre d'appels d'urgence ; utilisé depuis pour des demandes très variées.
+- Fonctionnement : on appelle, chacun parle sa langue, l'IA interprète en temps réel et chacun entend l'autre dans sa langue.
+- Exemple : Ahmet, client turc, appelle le concierge d'un hôtel 4 étoiles à Paris. Ahmet parle turc, André (le concierge) parle français ; ils se comprennent.
+- Pour qui : hôtels et conciergeries, centres d'appels d'urgence et collectivités, toute organisation en contact téléphonique avec un public international.
+- Positionnement : complémentaire des interprètes humains, ne les remplace pas ; ouvre des usages nouveaux (appel imprévu, de nuit, langue rare, échange court).
+
+## Pages
+
+- [Accueil et présentation complète](https://www.votre-domaine.fr/) : fonctionnement, usages, FAQ, contact.
+
+## Contact
+
+- E-mail : contact@votre-domaine.fr
+- Téléphone : +33 0 00 00 00 00
