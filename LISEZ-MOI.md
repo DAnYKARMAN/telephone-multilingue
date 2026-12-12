@@ -1,4 +1,4 @@
-# Site « Téléphone multilingue » : à quoi sert chaque fichier
+# Site TELEFONIA : à quoi sert chaque fichier
 
 - **index.html** : la page du site (tout le texte que vous lisez). C'est le seul fichier à relire.
 - **robots.txt** : dit à Google et aux assistants IA (ChatGPT, Claude, Gemini, Perplexity…) qu'ils ont le droit de lire le site.

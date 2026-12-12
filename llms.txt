@@ -1,6 +1,6 @@
-# Téléphone multilingue (Sogedicom)
+# TELEFONIA (Sogedicom)
 
-> Service d'interprétation téléphonique en temps réel par intelligence artificielle. Chaque interlocuteur parle sa propre langue et entend l'autre dans la sienne. Fonctionne sans changer votre numéro de téléphone habituel par simple transfert d'appel vers une ligne dédiée sur ordinateur, même depuis un téléphone fixe, sans application ni connexion internet requise pour l'appelant.
+> TELEFONIA (aussi appelé « téléphone multilingue ») est un service d'interprétation téléphonique en temps réel par intelligence artificielle. Chaque interlocuteur parle sa propre langue et entend l'autre dans la sienne. Fonctionne sans changer votre numéro de téléphone habituel par simple transfert d'appel vers une ligne dédiée sur ordinateur, même depuis un téléphone fixe, sans application ni connexion internet requise pour l'appelant.
 
 ## L'essentiel
 
