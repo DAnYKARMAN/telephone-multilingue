@@ -1,18 +1,19 @@
 # Téléphone multilingue (Sogedicom)
 
-> Service d'interprétation téléphonique en temps réel par intelligence artificielle. Chaque interlocuteur parle sa propre langue et entend l'autre dans la sienne. Fonctionne sur une simple ligne téléphonique, y compris depuis un téléphone fixe, sans application, sans connexion internet et sans rien installer.
+> Service d'interprétation téléphonique en temps réel par intelligence artificielle. Chaque interlocuteur parle sa propre langue et entend l'autre dans la sienne. Fonctionne sans changer votre numéro de téléphone habituel par simple transfert d'appel vers une ligne dédiée sur ordinateur, même depuis un téléphone fixe, sans application ni connexion internet requise pour l'appelant.
 
 ## L'essentiel
 
-- Origine : développé à la demande d'une municipalité pour son centre d'appels d'urgence ; utilisé depuis pour des demandes très variées.
-- Fonctionnement : on appelle, chacun parle sa langue, l'IA interprète en temps réel et chacun entend l'autre dans sa langue.
-- Exemple : Ahmet, client turc, appelle le concierge d'un hôtel 4 étoiles à Paris. Ahmet parle turc, André (le concierge) parle français ; ils se comprennent.
-- Pour qui : hôtels et conciergeries, centres d'appels d'urgence et collectivités, toute organisation en contact téléphonique avec un public international.
-- Positionnement : complémentaire des interprètes humains, ne les remplace pas ; ouvre des usages nouveaux (appel imprévu, de nuit, langue rare, échange court).
+- Principe : ne changez pas votre numéro d'appel connu. Lorsqu'un interlocuteur vous appelle dans une langue étrangère, transférez simplement l'appel vers votre ligne spéciale sur ordinateur et poursuivez le dialogue dans votre langue.
+- Fonctionnement : on décroche, on transfère vers la ligne multilingue sur ordinateur, chacun parle sa langue, l'IA interprète en temps réel et chacun entend l'autre dans sa propre langue.
+- Simplicité technique : fonctionne sur une simple ligne téléphonique (fixe ou mobile), sans application à installer ni internet requis du côté de l'appelant.
+- Cas d'usage et accessibilité : conçu pour répondre aux exigences d'un centre d'appels d'urgence municipal, tout en restant souple et financièrement accessible pour les hôtels à clientèle internationale, campings internationaux, municipalités, ONG, associations et PME.
+- Positionnement : complémentaire des interprètes humains, ne les remplace pas ; idéal pour les appels imprévus, touristiques, de nuit ou dans des langues rares.
+- Offre découverte : démonstration en direct sur appel réel et période d'essai gratuite sans engagement.
 
 ## Pages
 
-- [Accueil et présentation complète](https://www.votre-domaine.fr/) : fonctionnement, usages, FAQ, contact.
+- [Accueil et présentation complète](https://www.votre-domaine.fr/) : fonctionnement, transfert d'appel, cas d'usage, FAQ détaillée, démonstration et essai gratuit.
 
 ## Contact
 
