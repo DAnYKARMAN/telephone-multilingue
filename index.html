@@ -172,7 +172,7 @@ nav a:hover{color:#fff}
 .who{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .who.b{align-items:flex-end;text-align:right}
 .av{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;font:900 18px "Unbounded";color:#0b1f4b}
-.a .av{background:#ffd24a}.b .av{background:#8fe3ff}
+.flag{display:block;width:72px;height:48px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .who b{font:700 22px/1.1 "Unbounded";color:#fff}
 .who small{font-size:15px;color:#c7d1ef}
 .lang{display:inline-block;border-radius:6px;padding:5px 12px;font-weight:700;font-size:17px;line-height:1.2}
@@ -187,7 +187,7 @@ nav a:hover{color:#fff}
 .arrow{align-self:center;text-align:center;font:900 30px "Unbounded";color:#ff2d7a}
 .cap{grid-column:1/-1;text-align:center;font-size:15px;color:#c7d1ef;margin:0}
 .cap .brand{color:#fff}
-@media(max-width:420px){.call{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:12px 4px}.bub{padding:10px}.who b{font-size:18px}.av{width:46px;height:46px;font-size:18px}}
+@media(max-width:420px){.call{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:12px 4px}.bub{padding:10px}.who b{font-size:18px}.flag{width:58px;height:39px}}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
 
 section{padding:clamp(48px,7vw,96px) 0}
@@ -272,9 +272,9 @@ footer a{color:#dfe5f7}
     </div>
 
     <figure class="call" aria-label="Exemple d'appel interprété en temps réel par TELEFONIA">
-      <div class="who a"><span class="av" aria-hidden="true">TR</span><b>Ahmet</b><span class="lang">parle turc</span><small>client de l’hôtel</small></div>
+      <div class="who a"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Drapeau turc"><rect width="60" height="40" rx="4" fill="#E30A17"/><circle cx="20" cy="20" r="10" fill="#fff"/><circle cx="22.5" cy="20" r="8" fill="#E30A17"/><polygon points="28.30,20.00 31.75,18.88 31.75,15.24 33.89,18.18 37.35,17.06 35.21,20.00 37.35,22.94 33.89,21.82 31.75,24.76 31.75,21.12" fill="#fff"/></svg><b>Ahmet</b><span class="lang">parle turc</span><small>client de l’hôtel</small></div>
       <div class="mid"><span class="ia" aria-hidden="true">IA</span></div>
-      <div class="who b"><span class="av" aria-hidden="true">FR</span><b>André</b><span class="lang">parle français</span><small>concierge, hôtel 4★ à Paris</small></div>
+      <div class="who b"><svg class="flag" viewBox="0 0 60 40" role="img" aria-label="Drapeau français"><clipPath id="fc"><rect width="60" height="40" rx="4"/></clipPath><g clip-path="url(#fc)"><rect width="20" height="40" fill="#000091"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#E1000F"/></g></svg><b>André</b><span class="lang">parle français</span><small>concierge, hôtel 4★ à Paris</small></div>
 
       <p class="bub tr l"><span class="lang">Turc</span><span class="v">Ahmet dit</span>« Merhaba, bu akşam için bir oda ayırtmak istiyorum. »</p>
       <div class="arrow" aria-hidden="true">→</div>
