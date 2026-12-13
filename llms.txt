@@ -14,6 +14,7 @@
 ## Pages
 
 - [Accueil et présentation complète](https://www.votre-domaine.fr/) : fonctionnement, transfert d'appel, cas d'usage, FAQ détaillée, démonstration et essai gratuit.
+- [Confidentialité et RGPD](https://www.votre-domaine.fr/confidentialite.html) : aucune conversation conservée par défaut, transcription optionnelle effacée automatiquement (30 jours maximum), appelants informés en début d'appel qu'une IA traduit, hébergement dans l'Union européenne, aucune utilisation des appels pour entraîner l'IA.
 
 ## Contact
 

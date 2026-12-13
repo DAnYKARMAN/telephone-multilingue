@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité et RGPD : TELEFONIA</title>
+<meta name="description" content="Comment TELEFONIA protège les conversations : aucune conservation par défaut, transcription optionnelle effacée automatiquement, appelants informés, hébergement en Europe, aucune utilisation des appels pour entraîner l'IA.">
+<meta name="robots" content="index, follow">
+<!-- À remplacer par votre URL Netlify ou votre nom de domaine définitif -->
+<link rel="canonical" href="https://www.votre-domaine.fr/confidentialite.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Confidentialité et RGPD : TELEFONIA">
+<meta property="og:description" content="Aucune conversation conservée par défaut. Transcription optionnelle effacée automatiquement. Hébergement en Europe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#070f26);
+  --ink:light-dark(#14182b,#e9ecf5);
+  --soft:light-dark(#4a5170,#aab2cc);
+  --band:#0b1f4b;--band2:light-dark(#eef1f8,#0e1a3c);
+  --acc:#e0115f;--acc2:light-dark(#b30d4b,#ff5c95);
+  --card:light-dark(#ffffff,#0f1b40);--line:light-dark(#dde2ee,#22305c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;margin:0 0 .5em}
+h1{font-size:clamp(28px,3.9vw,44px);font-weight:700;line-height:1.12}
+h2{font-size:clamp(21px,2.4vw,28px);font-weight:700;line-height:1.2;margin-top:1.8em}
+h3{font-size:17px;font-weight:700;line-height:1.3}
+p,ul{margin:0 0 1em}
+li{margin-bottom:.4em}
+a{color:var(--acc2)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.todo{background:#ffe27a;color:#3a2e00;padding:0 .3em;border-radius:3px;font-weight:500}
+.brand{font-family:"Unbounded",sans-serif;font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.brand i,.logo i{font-style:normal;color:#ff2d7a}
+
+header.top{background:var(--band);color:#fff}
+header.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:900 24px/1 "Unbounded",sans-serif;color:#fff;text-decoration:none;letter-spacing:.02em}
+header.top nav a{color:#dfe5f7;text-decoration:none;font-weight:500;padding:10px 0}
+header.top nav a:hover{color:#fff}
+
+.hero{background:var(--band);color:#fff;padding:clamp(28px,5vw,56px) 0 clamp(36px,5vw,64px)}
+.kicker{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#ff85b3;margin-bottom:12px}
+.hero p{font-size:clamp(18px,1.6vw,21px);color:#dfe5f7;max-width:40em;margin:0}
+
+.warn{background:#ffe27a;color:#3a2e00;padding:12px 0;font-size:15px;font-weight:500}
+
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:clamp(32px,5vw,56px) 0 8px}
+.keys div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:10px;padding:20px}
+.keys b{display:block;font:700 17px/1.3 "Unbounded";margin-bottom:6px}
+.keys span{color:var(--soft);font-size:15px}
+
+.doc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:24px 0 clamp(48px,7vw,96px)}
+.toc{position:sticky;top:24px;align-self:start;font-size:15px}
+.toc b{display:block;font:700 13px "Unbounded";text-transform:uppercase;letter-spacing:.05em;margin:24px 0 10px;color:var(--soft)}
+.toc ol{margin:0;padding-left:1.2em}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--acc2)}
+.body{max-width:46em}
+.body p,.body li{color:var(--ink)}
+.box{background:var(--band2);border-radius:12px;padding:20px 24px;margin:0 0 1.2em}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.quote{border-left:5px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0;padding:16px 22px;font-weight:500;margin:0 0 1.2em}
+table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:"Unbounded";font-size:13px;font-weight:700;background:var(--band2)}
+.tablewrap{overflow-x:auto}
+@media(max-width:860px){.doc{grid-template-columns:minmax(0,1fr)}.toc{position:static}}
+
+footer{background:#061436;color:#aab6dc;font-size:14px;padding:22px 0}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#dfe5f7}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="w">
+    <a class="logo" href="/" aria-label="TELEFONIA, accueil">TELEFON<i>IA</i></a>
+    <nav aria-label="Menu principal"><a href="/">← Retour à l'accueil</a></nav>
+  </div>
+</header>
+
+<div class="warn" role="note">
+  <div class="w">Document provisoire : à faire valider par un avocat ou un délégué à la protection des données (DPO) avant la mise en service commerciale. Les passages surlignés en jaune sont à compléter.</div>
+</div>
+
+<main>
+<section class="hero" aria-labelledby="titre">
+  <div class="w">
+    <span class="kicker">Confidentialité et RGPD</span>
+    <h1 id="titre">Vos appels restent les vôtres</h1>
+    <p>Par défaut, <span class="brand">TELEFON<i>IA</i></span> traduit la conversation en direct et n'en garde rien. Cette page explique, simplement, quelles données passent par le service, combien de temps et sous quelles garanties, pour vous comme pour vos appelants.</p>
+  </div>
+</section>
+
+<div class="w">
+  <div class="keys" aria-label="L'essentiel">
+    <div><b>Rien conservé par défaut</b><span>la voix est traduite en direct, puis effacée. Aucun enregistrement de l'appel.</span></div>
+    <div><b>Transcription en option</b><span>activée uniquement par vous, et effacée automatiquement au bout de 30 jours maximum.</span></div>
+    <div><b>Appelants informés</b><span>un court message annonce, au début de l'appel, que la traduction est faite par une IA.</span></div>
+    <div><b>Hébergé en Europe</b><span>serveurs situés dans l'Union européenne.</span></div>
+    <div><b>Aucun entraînement d'IA</b><span>vos conversations ne servent jamais à entraîner une intelligence artificielle.</span></div>
+  </div>
+
+  <div class="doc">
+    <nav class="toc" aria-label="Sommaire">
+      <b>Sommaire</b>
+      <ol>
+        <li><a href="#qui">Qui fait quoi</a></li>
+        <li><a href="#appel">Pendant un appel</a></li>
+        <li><a href="#donnees">Données et durées</a></li>
+        <li><a href="#transcription">Transcription optionnelle</a></li>
+        <li><a href="#hebergement">Hébergement et prestataires</a></li>
+        <li><a href="#securite">Sécurité</a></li>
+        <li><a href="#clients">Pour nos clients professionnels</a></li>
+        <li><a href="#droits">Droits des appelants</a></li>
+        <li><a href="#site">Ce site internet</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <div class="body">
+
+      <h2 id="qui">1. Qui fait quoi</h2>
+      <p>Quand un hôtel, une entreprise ou une collectivité utilise <span class="brand">TELEFON<i>IA</i></span> pour traduire ses appels, c'est ce client qui décide d'utiliser le service et pour quoi faire. Au sens du Règlement général sur la protection des données (RGPD) :</p>
+      <ul>
+        <li><strong>Notre client</strong> (l'hôtel, l'entreprise…) est le <strong>responsable du traitement</strong>.</li>
+        <li><strong><span class="todo">[Nom de la société]</span></strong>, qui exploite <span class="brand">TELEFON<i>IA</i></span>, agit comme <strong>sous-traitant</strong> (article 28 du RGPD) : nous traitons les données uniquement pour fournir la traduction, sur instruction du client, et jamais pour notre propre compte.</li>
+      </ul>
+      <p>Ce partage des rôles est écrit noir sur blanc dans un <strong>contrat de sous-traitance des données</strong> (souvent appelé « DPA »), annexé à nos conditions générales de vente et signé avec chaque client.</p>
+      <p>Pour les données de nos propres clients (contacts commerciaux, facturation) et pour ce site internet, <span class="todo">[Nom de la société]</span> est responsable du traitement.</p>
+
+      <h2 id="appel">2. Pendant un appel</h2>
+      <p>Au tout début de chaque appel traduit, un court message automatique informe l'appelant, dans sa langue, par exemple :</p>
+      <p class="quote">« Cet appel est traduit en temps réel par une intelligence artificielle. »</p>
+      <p>Ce message est diffusé par <span class="brand">TELEFON<i>IA</i></span> lui-même : notre client n'a rien à faire. Il répond à l'obligation de transparence du règlement européen sur l'intelligence artificielle (AI Act) et à l'obligation d'information du RGPD. Si la transcription est activée, le message le précise également.</p>
+      <p>Ensuite, la voix de chaque interlocuteur est convertie en texte, traduite, puis restituée en voix dans l'autre langue, en quelques fractions de seconde. <strong>Ces données ne servent qu'à la traduction et sont effacées dès qu'elles ne sont plus utiles à la conversation en cours.</strong> Nous n'enregistrons pas l'audio des appels.</p>
+
+      <h2 id="donnees">3. Données traitées et durées de conservation</h2>
+      <div class="tablewrap">
+      <table>
+        <thead><tr><th scope="col">Donnée</th><th scope="col">Pourquoi</th><th scope="col">Combien de temps</th></tr></thead>
+        <tbody>
+          <tr><td>Voix et texte de la conversation</td><td>Traduire en temps réel</td><td>Le temps de la traduction, puis effacés. Rien n'est conservé après l'appel.</td></tr>
+          <tr><td>Transcription écrite (seulement si le client l'a activée)</td><td>Permettre au client de relire un échange</td><td>30 jours maximum, ou moins si le client a choisi une durée plus courte, puis effacement automatique.</td></tr>
+          <tr><td>Informations techniques de l'appel : date, heure, durée, langues utilisées</td><td>Facturer le service, assurer son bon fonctionnement</td><td><span class="todo">[durée à confirmer, par exemple 12 mois]</span></td></tr>
+          <tr><td>Numéro de l'appelant</td><td>Acheminer l'appel (nécessité technique de la téléphonie)</td><td><span class="todo">[à confirmer avec l'opérateur téléphonique : non conservé, ou masqué dans les relevés]</span></td></tr>
+          <tr><td>Coordonnées de nos clients (nom, e-mail, téléphone, adresse de facturation)</td><td>Gérer le contrat et la facturation</td><td>Durée du contrat, puis durées légales (10 ans pour les pièces comptables).</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Nous ne vendons, ne louons et ne cédons aucune donnée. Nous ne faisons ni publicité ciblée, ni profilage des appelants.</p>
+
+      <h2 id="transcription">4. La transcription optionnelle</h2>
+      <p>La transcription écrite des appels est <strong>désactivée par défaut</strong>. Seul le client peut l'activer, depuis son espace, s'il en a un besoin réel (par exemple garder une trace d'une réservation).</p>
+      <ul>
+        <li><strong>Effacement automatique</strong> après 30 jours maximum. Le client peut réduire cette durée (par exemple 24 heures ou 7 jours).</li>
+        <li><strong>Suppression immédiate</strong> possible à tout moment, appel par appel ou en totalité.</li>
+        <li><strong>Appelant prévenu</strong> : le message d'accueil indique que l'appel est transcrit.</li>
+        <li><strong>Accès réservé</strong> aux personnes que le client autorise.</li>
+      </ul>
+      <p>Avant d'activer la transcription, le client doit s'assurer qu'elle est justifiée et l'indiquer dans sa propre politique de confidentialité (voir la partie 7).</p>
+
+      <h2 id="hebergement">5. Hébergement et prestataires</h2>
+      <p>Les traitements sont réalisés sur des serveurs situés dans l'<strong>Union européenne</strong>. Pour fonctionner, le service s'appuie sur des prestataires techniques (téléphonie, reconnaissance vocale, traduction, synthèse vocale, hébergement). Nous les choisissons selon trois exigences :</p>
+      <ul>
+        <li>traitement des données dans l'Union européenne ;</li>
+        <li>engagement écrit de <strong>ne pas utiliser les conversations pour entraîner leurs modèles d'IA</strong> ;</li>
+        <li>contrat de sous-traitance conforme à l'article 28 du RGPD.</li>
+      </ul>
+      <p>La liste à jour de ces prestataires est fournie à nos clients en annexe du contrat de sous-traitance. Nous les prévenons avant tout changement, afin qu'ils puissent s'y opposer.</p>
+      <div class="box"><p><span class="todo">[Liste des prestataires à compléter : nom, rôle, pays d'hébergement]</span></p></div>
+
+      <h2 id="securite">6. Sécurité</h2>
+      <ul>
+        <li>Communications chiffrées entre les interlocuteurs et nos serveurs.</li>
+        <li>Transcriptions stockées chiffrées, accessibles uniquement aux personnes autorisées par le client.</li>
+        <li>Accès de notre équipe limité au strict nécessaire (assistance technique, à la demande du client).</li>
+        <li>En cas de violation de données, nous prévenons le client concerné sans délai, pour qu'il puisse informer la CNIL dans les 72 heures si nécessaire.</li>
+      </ul>
+
+      <h2 id="clients">7. Pour nos clients professionnels</h2>
+      <p>Notre objectif : que l'usage de <span class="brand">TELEFON<i>IA</i></span> ne vous expose à aucun risque vis-à-vis de la CNIL. Nous prenons en charge l'essentiel :</p>
+      <ul>
+        <li>le message d'information des appelants au début de chaque appel ;</li>
+        <li>l'absence de conservation par défaut et l'effacement automatique des transcriptions ;</li>
+        <li>le contrat de sous-traitance (DPA), prêt à signer ;</li>
+        <li>la documentation à joindre à votre registre des traitements.</li>
+      </ul>
+      <p>De votre côté, il vous reste à :</p>
+      <ul>
+        <li>mentionner l'utilisation d'un service de traduction téléphonique dans votre politique de confidentialité (nous vous fournissons un paragraphe type) ;</li>
+        <li>inscrire ce traitement dans votre registre des traitements ;</li>
+        <li>n'activer la transcription que si elle vous est réellement utile, et choisir la durée de conservation la plus courte possible ;</li>
+        <li>nous transmettre les demandes d'appelants qui souhaitent exercer leurs droits, si elles concernent une transcription.</li>
+      </ul>
+
+      <h2 id="droits">8. Droits des appelants</h2>
+      <p>Toute personne dont les données sont traitées peut demander à y accéder, à les faire rectifier ou effacer, à limiter leur traitement ou à s'y opposer. Comme aucune conversation n'est conservée par défaut, il n'existe en général aucune donnée à communiquer.</p>
+      <p>Si une transcription existe, la demande peut être adressée à l'établissement appelé ou à nous directement : nous la traiterons avec lui dans un délai d'un mois.</p>
+      <p>Chacun peut aussi introduire une réclamation auprès de la CNIL : <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">www.cnil.fr/fr/plaintes</a>.</p>
+
+      <h2 id="site">9. Ce site internet</h2>
+      <p>Ce site ne dépose <strong>aucun cookie publicitaire ni de mesure d'audience</strong>. Il est hébergé par Netlify. Les polices de caractères sont chargées depuis Google Fonts, ce qui transmet techniquement votre adresse IP à Google. <span class="todo">[à envisager : héberger les polices directement sur le site pour éviter ce transfert]</span></p>
+      <p>Si vous nous écrivez pour une démonstration, vos coordonnées servent uniquement à vous répondre et à préparer cette démonstration. Elles sont conservées 3 ans au maximum après notre dernier échange si aucun contrat n'est signé.</p>
+
+      <h2 id="contact">10. Contact</h2>
+      <div class="box">
+        <p><strong>Exploitant du service :</strong> <span class="todo">[Nom de la société, forme juridique, adresse, SIREN]</span></p>
+        <p><strong>Questions sur vos données :</strong> <span class="todo">[e-mail dédié, par exemple confidentialite@votre-domaine.fr]</span></p>
+        <p><strong>Délégué à la protection des données (DPO) :</strong> <span class="todo">[nom ou cabinet, e-mail]</span></p>
+      </div>
+      <p>Dernière mise à jour : <span class="todo">[date]</span>.</p>
+
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="w">
+    <span>© 2026 <span class="todo">[Nom de la société]</span>. <span class="brand">TELEFON<i>IA</i></span> : interprétation téléphonique par IA.</span>
+    <span><a href="/">Accueil</a> · <a href="/confidentialite.html" aria-current="page">Confidentialité</a> · <a href="#">Mentions légales</a> <span class="todo">à rédiger</span></span>
+  </div>
+</footer>
+
+</body>
+</html>
